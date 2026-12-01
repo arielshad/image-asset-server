@@ -6,7 +6,7 @@
       "art.painting"
     ]
   },
-  "updatedAt": "2026-11-25T14:17:52.457Z",
+  "updatedAt": "2026-12-01T22:35:33.947Z",
   "images": [
     {
       "id": "openverse:a40da463-5b0f-4982-bf83-ba40153052ec",
@@ -172,31 +172,6 @@
       "width": 9310,
       "height": 6237,
       "year": 1884
-    },
-    {
-      "id": "loc:2021670666",
-      "provider": "loc",
-      "title": "View of the Port of La Luz and the City of Las Palmas de Gran Canaria.",
-      "category": "art.painting",
-      "url": "https://www.loc.gov/item/2021670666/",
-      "downloadable": true,
-      "thumbnailUrl": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:13:06:9:wdl_13069:cabgc_016_0001/full/pct:12.5/0/default.jpg",
-      "previewUrl": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:13:06:9:wdl_13069:cabgc_016_0001/full/pct:100/0/default.jpg",
-      "author": "eliseo meifrén",
-      "license": {
-        "id": "LicenseRef-Rights-not-stated",
-        "name": "Rights not stated",
-        "url": "https://www.loc.gov/rr/print/195_copr.html",
-        "verdict": "check-terms"
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "landscape",
-      "width": 2646,
-      "height": 1937,
-      "year": 1889
     },
     {
       "id": "wikimediacommons:Milwaukee_Art_Museum_January_2023_09_(The_European_Galleries--Impressionism_and_Its_Influence).jpg",
@@ -1003,6 +978,31 @@
       "orientation": "landscape",
       "width": 1024,
       "height": 816
+    },
+    {
+      "id": "openverse:d6890ec6-11ff-41dc-a45b-b98111b4535e",
+      "provider": "openverse",
+      "title": "National Museum of Korea - Beyond Impressionism, the Birth of Modern Art 04",
+      "category": "art.painting",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=36228068",
+      "downloadable": true,
+      "thumbnailUrl": "https://api.openverse.org/v1/images/d6890ec6-11ff-41dc-a45b-b98111b4535e/thumb/",
+      "previewUrl": "https://api.openverse.org/v1/images/d6890ec6-11ff-41dc-a45b-b98111b4535e/thumb/",
+      "author": "KOREA.NET - Official page of the Republic of Korea",
+      "license": {
+        "id": "CC-BY-SA-2.0",
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 4984,
+      "height": 1824
     }
   ]
 }

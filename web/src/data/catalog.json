@@ -1,19 +1,19 @@
 {
-  "countedAt": "2026-12-03T03:46:05.474Z",
+  "countedAt": "2026-12-04T05:10:33.195Z",
   "totals": {
     "listings": {
-      "count": 140826664,
+      "count": 140859084,
       "atLeast": true
     },
     "free": {
-      "count": 140826664,
+      "count": 140859084,
       "atLeast": true
     },
     "cc0": {
       "count": 11383
     },
     "directDownload": {
-      "count": 140826664,
+      "count": 140859084,
       "atLeast": true
     },
     "addedLast30Days": 0,
@@ -28,7 +28,7 @@
       "count": 580954
     },
     "art": {
-      "count": 101086
+      "count": 101085
     }
   },
   "byLicense": {
@@ -57,11 +57,11 @@
       "homepage": "https://openverse.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 918054044,
-      "free": 918054044,
+      "total": 918300393,
+      "free": 918300393,
       "byCategory": {},
       "categories": {
-        "Wikimedia Commons": 90714760,
+        "Wikimedia Commons": 90853309,
         "Animal Diversity Web": 15554,
         "Biodiversity Heritage Library": 247705,
         "Brooklyn Museum": 72339,
@@ -78,7 +78,7 @@
         "Smithsonian Institution: Smithsonian Gardens": 13598,
         "Smithsonian Institution: Anacostia Community Museum": 773,
         "Geograph Britain and Ireland": 1090119,
-        "Metropolitan Museum of Art": 500842,
+        "Metropolitan Museum of Art": 500889,
         "Museums Victoria": 184155,
         "NASA": 131756,
         "Rawpixel": 1291963,
@@ -98,25 +98,25 @@
         "WOCinTech Chat": 268,
         "Finnish Heritage Agency": 318492,
         "StockSnap.io": 40333,
-        "WP Photo Directory": 47398,
+        "WP Photo Directory": 47921,
         "National Gallery of Denmark (SMK)": 53557,
         "Finnish Satakunnan Museum": 27542,
         "Just take it free": 221,
         "PhyloPic": 13448,
         "National Museum of Finland": 452,
-        "Europeana": 14024280,
+        "Europeana": 14082931,
         "iNaturalist": 266268617,
         "Nappy": 2211,
         "Wellcome Collection": 92478,
         "Gulbenkian Art Library": 7852,
-        "Flickr": 536780402,
+        "Flickr": 536828981,
         "Science Museum – UK": 106876,
         "Katmai National Park Service": 2189,
         "New York Public Library": 1281
       },
       "method": "api.openverse.org /v1/images/stats/: media_count per source, summed",
       "mirror": true,
-      "countedAt": "2026-12-03T03:46:05.474Z"
+      "countedAt": "2026-12-04T05:10:33.195Z"
     },
     {
       "id": "wikimediacommons",
@@ -124,15 +124,15 @@
       "homepage": "https://commons.wikimedia.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 138470301,
-      "free": 138470301,
+      "total": 138502706,
+      "free": 138502706,
       "byCategory": {},
       "categories": {
-        "Vector drawings (SVG)": 5378389,
-        "4K or larger": 78461659
+        "Vector drawings (SVG)": 5383204,
+        "4K or larger": 78479132
       },
       "method": "MediaWiki search totalhits for filetype:bitmap|drawing (and filetype:drawing, filew/fileh for the tiers)",
-      "countedAt": "2026-12-03T03:46:05.474Z"
+      "countedAt": "2026-12-04T05:10:33.195Z"
     },
     {
       "id": "loc",
@@ -146,7 +146,7 @@
         "archive": 1133669
       },
       "method": "loc.gov /photos/ pagination.of with fa=access-restricted:false",
-      "countedAt": "2026-12-03T03:46:05.474Z"
+      "countedAt": "2026-12-04T05:10:33.195Z"
     },
     {
       "id": "iconify",
@@ -197,7 +197,7 @@
         "Archive / Unmaintained": 14649
       },
       "method": "api.iconify.design /collections: `total` per icon set, summed",
-      "countedAt": "2026-12-03T03:46:05.474Z"
+      "countedAt": "2026-12-04T05:10:33.195Z"
     },
     {
       "id": "met",
@@ -205,15 +205,15 @@
       "homepage": "https://www.metmuseum.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 371607,
-      "free": 371607,
+      "total": 371619,
+      "free": 371619,
       "byCategory": {},
       "categories": {
         "paintings": 61322,
         "photographs": 37665
       },
       "method": "collectionapi.metmuseum.org v1.1 search totals with hasImages=true&isPublicDomain=true",
-      "countedAt": "2026-12-03T03:46:05.474Z"
+      "countedAt": "2026-12-04T05:10:33.195Z"
     },
     {
       "id": "nasa",
@@ -221,16 +221,16 @@
       "homepage": "https://images.nasa.gov",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 169047,
+      "total": 169051,
       "atLeast": true,
-      "free": 169047,
+      "free": 169051,
       "byCategory": {},
       "categories": {
         "Hubble": 4789,
         "Earth": 41258
       },
       "method": "images-api.nasa.gov search total_hits for media_type=image (q=nasa matches almost every item, so it is a lower bound)",
-      "countedAt": "2026-12-03T03:46:05.474Z"
+      "countedAt": "2026-12-04T05:10:33.195Z"
     },
     {
       "id": "artic",
@@ -238,16 +238,16 @@
       "homepage": "https://www.artic.edu",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 59184,
-      "free": 59184,
+      "total": 59180,
+      "free": 59180,
       "byCategory": {
-        "art": 59184
+        "art": 59180
       },
       "categories": {
-        "paintings": 1936
+        "paintings": 1935
       },
       "method": "api.artic.edu artworks/search pagination.total with is_public_domain=true and an image_id",
-      "countedAt": "2026-12-03T03:46:05.474Z"
+      "countedAt": "2026-12-04T05:10:33.195Z"
     },
     {
       "id": "cleveland",
@@ -255,17 +255,17 @@
       "homepage": "https://www.clevelandart.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 41902,
-      "free": 41902,
+      "total": 41905,
+      "free": 41905,
       "byCategory": {
-        "art": 41902
+        "art": 41905
       },
       "categories": {
         "paintings": 3964,
-        "photographs": 1011
+        "photographs": 1012
       },
       "method": "openaccess-api.clevelandart.org info.total with has_image=1&cc0=1 (and type= for the breakdown)",
-      "countedAt": "2026-12-03T03:46:05.474Z"
+      "countedAt": "2026-12-04T05:10:33.195Z"
     }
   ],
   "linked": [

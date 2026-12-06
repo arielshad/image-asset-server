@@ -1,19 +1,19 @@
 {
-  "countedAt": "2026-12-05T13:17:15.817Z",
+  "countedAt": "2026-12-06T13:24:55.570Z",
   "totals": {
     "listings": {
-      "count": 140910623,
+      "count": 140969947,
       "atLeast": true
     },
     "free": {
-      "count": 140910623,
+      "count": 140969947,
       "atLeast": true
     },
     "cc0": {
       "count": 11383
     },
     "directDownload": {
-      "count": 140910623,
+      "count": 140969947,
       "atLeast": true
     },
     "addedLast30Days": 0,
@@ -22,7 +22,7 @@
   },
   "byCategory": {
     "archive": {
-      "count": 1133669
+      "count": 1133646
     },
     "icons": {
       "count": 581322
@@ -116,7 +116,7 @@
       },
       "method": "api.openverse.org /v1/images/stats/: media_count per source, summed",
       "mirror": true,
-      "countedAt": "2026-12-05T13:17:15.817Z"
+      "countedAt": "2026-12-06T13:24:55.570Z"
     },
     {
       "id": "wikimediacommons",
@@ -124,15 +124,15 @@
       "homepage": "https://commons.wikimedia.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 138553817,
-      "free": 138553817,
+      "total": 138613163,
+      "free": 138613163,
       "byCategory": {},
       "categories": {
-        "Vector drawings (SVG)": 5390791,
-        "4K or larger": 78506544
+        "Vector drawings (SVG)": 5395647,
+        "4K or larger": 78546065
       },
       "method": "MediaWiki search totalhits for filetype:bitmap|drawing (and filetype:drawing, filew/fileh for the tiers)",
-      "countedAt": "2026-12-05T13:17:15.817Z"
+      "countedAt": "2026-12-06T13:24:55.570Z"
     },
     {
       "id": "loc",
@@ -140,17 +140,13 @@
       "homepage": "https://www.loc.gov/photos/",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 1133669,
-      "free": 1133669,
+      "total": 1133646,
+      "free": 1133646,
       "byCategory": {
-        "archive": 1133669
+        "archive": 1133646
       },
       "method": "loc.gov /photos/ pagination.of with fa=access-restricted:false",
-      "countedAt": "2026-12-04T05:10:33.195Z",
-      "stale": {
-        "since": "2026-12-04T05:10:33.195Z",
-        "error": "The operation was aborted due to timeout"
-      }
+      "countedAt": "2026-12-06T13:24:55.570Z"
     },
     {
       "id": "iconify",
@@ -201,7 +197,7 @@
         "Archive / Unmaintained": 14649
       },
       "method": "api.iconify.design /collections: `total` per icon set, summed",
-      "countedAt": "2026-12-05T13:17:15.817Z"
+      "countedAt": "2026-12-06T13:24:55.570Z"
     },
     {
       "id": "met",
@@ -209,15 +205,15 @@
       "homepage": "https://www.metmuseum.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 371656,
-      "free": 371656,
+      "total": 371657,
+      "free": 371657,
       "byCategory": {},
       "categories": {
         "paintings": 61328,
         "photographs": 37693
       },
       "method": "collectionapi.metmuseum.org v1.1 search totals with hasImages=true&isPublicDomain=true",
-      "countedAt": "2026-12-05T13:17:15.817Z"
+      "countedAt": "2026-12-06T13:24:55.570Z"
     },
     {
       "id": "nasa",
@@ -234,7 +230,7 @@
         "Earth": 41270
       },
       "method": "images-api.nasa.gov search total_hits for media_type=image (q=nasa matches almost every item, so it is a lower bound)",
-      "countedAt": "2026-12-05T13:17:15.817Z"
+      "countedAt": "2026-12-06T13:24:55.570Z"
     },
     {
       "id": "artic",
@@ -251,7 +247,7 @@
         "paintings": 1935
       },
       "method": "api.artic.edu artworks/search pagination.total with is_public_domain=true and an image_id",
-      "countedAt": "2026-12-05T13:17:15.817Z"
+      "countedAt": "2026-12-06T13:24:55.570Z"
     },
     {
       "id": "cleveland",
@@ -269,7 +265,7 @@
         "photographs": 1012
       },
       "method": "openaccess-api.clevelandart.org info.total with has_image=1&cc0=1 (and type= for the breakdown)",
-      "countedAt": "2026-12-05T13:17:15.817Z"
+      "countedAt": "2026-12-06T13:24:55.570Z"
     }
   ],
   "linked": [

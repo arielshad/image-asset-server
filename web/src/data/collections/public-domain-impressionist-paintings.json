@@ -6,7 +6,7 @@
       "art.painting"
     ]
   },
-  "updatedAt": "2026-12-01T22:35:33.947Z",
+  "updatedAt": "2026-12-08T15:29:29.765Z",
   "images": [
     {
       "id": "openverse:a40da463-5b0f-4982-bf83-ba40153052ec",
@@ -980,15 +980,15 @@
       "height": 816
     },
     {
-      "id": "openverse:d6890ec6-11ff-41dc-a45b-b98111b4535e",
+      "id": "openverse:7e9d84a0-9147-48db-9776-535b2db2c16b",
       "provider": "openverse",
-      "title": "National Museum of Korea - Beyond Impressionism, the Birth of Modern Art 04",
+      "title": "Goose impressionism",
       "category": "art.painting",
-      "url": "https://commons.wikimedia.org/w/index.php?curid=36228068",
+      "url": "https://www.flickr.com/photos/88913562@N00/27333908849",
       "downloadable": true,
-      "thumbnailUrl": "https://api.openverse.org/v1/images/d6890ec6-11ff-41dc-a45b-b98111b4535e/thumb/",
-      "previewUrl": "https://api.openverse.org/v1/images/d6890ec6-11ff-41dc-a45b-b98111b4535e/thumb/",
-      "author": "KOREA.NET - Official page of the Republic of Korea",
+      "thumbnailUrl": "https://api.openverse.org/v1/images/7e9d84a0-9147-48db-9776-535b2db2c16b/thumb/",
+      "previewUrl": "https://live.staticflickr.com/4734/27333908849_eed8fba573_b.jpg",
+      "author": "CAJC: in the PNW",
       "license": {
         "id": "CC-BY-SA-2.0",
         "name": "CC BY-SA 2.0",
@@ -1001,8 +1001,8 @@
         "jpg"
       ],
       "orientation": "landscape",
-      "width": 4984,
-      "height": 1824
+      "width": 1024,
+      "height": 693
     }
   ]
 }

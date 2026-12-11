@@ -6,7 +6,7 @@
       "art.drawing"
     ]
   },
-  "updatedAt": "2026-11-03T20:55:38.753Z",
+  "updatedAt": "2026-12-11T20:49:21.616Z",
   "images": [
     {
       "id": "loc:2022631227",
@@ -700,35 +700,6 @@
       "height": 1357
     },
     {
-      "id": "cleveland:679092",
-      "provider": "cleveland",
-      "title": "Satirical Prints of Suzhou Customs",
-      "category": "art.drawing",
-      "url": "https://clevelandart.org/art/2025.62",
-      "downloadable": true,
-      "styles": [
-        "drawing"
-      ],
-      "thumbnailUrl": "https://openaccess-cdn.clevelandart.org/2025.62/2025.62_web.jpg",
-      "previewUrl": "https://openaccess-cdn.clevelandart.org/2025.62/2025.62_web.jpg",
-      "license": {
-        "id": "LicenseRef-Museum-Open-Access",
-        "name": "Public domain (museum open access, CC0)",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "tif",
-        "jpg"
-      ],
-      "orientation": "landscape",
-      "width": 10892,
-      "height": 7911,
-      "year": 1760
-    },
-    {
       "id": "wikimediacommons:Musashino_by_Yoshida_Hiroshi,_1928,_woodblock_print,_Honolulu_Museum_of_Art.jpg",
       "provider": "wikimediacommons",
       "title": "Musashino by Yoshida Hiroshi, 1928, woodblock print, Honolulu Museum of Art",
@@ -999,6 +970,34 @@
       "orientation": "landscape",
       "width": 1110,
       "height": 889
+    },
+    {
+      "id": "openverse:55707ad0-9fcf-478d-b022-4e7cc262aec2",
+      "provider": "openverse",
+      "title": "Rose. Seiyo Soka Zufu (A Picture Album of Western Plants and Flowers) Woodblock print by Tanigami Konan (1917).",
+      "category": "art.drawing",
+      "url": "https://www.flickr.com/photos/97123293@N07/15615468856",
+      "downloadable": true,
+      "styles": [
+        "photo"
+      ],
+      "thumbnailUrl": "https://api.openverse.org/v1/images/55707ad0-9fcf-478d-b022-4e7cc262aec2/thumb/",
+      "previewUrl": "https://live.staticflickr.com/3938/15615468856_92275201d5_b.jpg",
+      "author": "Swallowtail Garden Seeds",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "check-terms",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 1024,
+      "height": 707
     }
   ]
 }

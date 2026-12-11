@@ -1,19 +1,19 @@
 {
-  "countedAt": "2026-12-10T19:38:05.577Z",
+  "countedAt": "2026-12-11T20:48:15.390Z",
   "totals": {
     "listings": {
-      "count": 141149945,
+      "count": 141182871,
       "atLeast": true
     },
     "free": {
-      "count": 141149945,
+      "count": 141182871,
       "atLeast": true
     },
     "cc0": {
       "count": 11450
     },
     "directDownload": {
-      "count": 141149945,
+      "count": 141182871,
       "atLeast": true
     },
     "addedLast30Days": 0,
@@ -116,7 +116,7 @@
       },
       "method": "api.openverse.org /v1/images/stats/: media_count per source, summed",
       "mirror": true,
-      "countedAt": "2026-12-10T19:38:05.577Z"
+      "countedAt": "2026-12-11T20:48:15.390Z"
     },
     {
       "id": "wikimediacommons",
@@ -124,15 +124,15 @@
       "homepage": "https://commons.wikimedia.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 138791479,
-      "free": 138791479,
+      "total": 138824371,
+      "free": 138824371,
       "byCategory": {},
       "categories": {
-        "Vector drawings (SVG)": 5410751,
-        "4K or larger": 78646836
+        "Vector drawings (SVG)": 5416862,
+        "4K or larger": 78660672
       },
       "method": "MediaWiki search totalhits for filetype:bitmap|drawing (and filetype:drawing, filew/fileh for the tiers)",
-      "countedAt": "2026-12-10T19:38:05.577Z"
+      "countedAt": "2026-12-11T20:48:15.390Z"
     },
     {
       "id": "loc",
@@ -201,7 +201,7 @@
         "Archive / Unmaintained": 14649
       },
       "method": "api.iconify.design /collections: `total` per icon set, summed",
-      "countedAt": "2026-12-10T19:38:05.577Z"
+      "countedAt": "2026-12-11T20:48:15.390Z"
     },
     {
       "id": "met",
@@ -209,15 +209,15 @@
       "homepage": "https://www.metmuseum.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 371715,
-      "free": 371715,
+      "total": 371738,
+      "free": 371738,
       "byCategory": {},
       "categories": {
         "paintings": 61335,
         "photographs": 37744
       },
       "method": "collectionapi.metmuseum.org v1.1 search totals with hasImages=true&isPublicDomain=true",
-      "countedAt": "2026-12-10T19:38:05.577Z"
+      "countedAt": "2026-12-11T20:48:15.390Z"
     },
     {
       "id": "nasa",
@@ -225,16 +225,16 @@
       "homepage": "https://images.nasa.gov",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 169186,
+      "total": 169197,
       "atLeast": true,
-      "free": 169186,
+      "free": 169197,
       "byCategory": {},
       "categories": {
         "Hubble": 4789,
-        "Earth": 41299
+        "Earth": 41304
       },
       "method": "images-api.nasa.gov search total_hits for media_type=image (q=nasa matches almost every item, so it is a lower bound)",
-      "countedAt": "2026-12-10T19:38:05.577Z"
+      "countedAt": "2026-12-11T20:48:15.390Z"
     },
     {
       "id": "artic",
@@ -251,7 +251,7 @@
         "paintings": 1934
       },
       "method": "api.artic.edu artworks/search pagination.total with is_public_domain=true and an image_id",
-      "countedAt": "2026-12-10T19:38:05.577Z"
+      "countedAt": "2026-12-11T20:48:15.390Z"
     },
     {
       "id": "cleveland",
@@ -269,7 +269,7 @@
         "photographs": 1012
       },
       "method": "openaccess-api.clevelandart.org info.total with has_image=1&cc0=1 (and type= for the breakdown)",
-      "countedAt": "2026-12-10T19:38:05.577Z"
+      "countedAt": "2026-12-11T20:48:15.390Z"
     }
   ],
   "linked": [

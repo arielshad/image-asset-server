@@ -17,4 +17,4 @@ resources:
 images:
   - name: ghcr.io/arielshad/image-asset-server
     # Replaced by CI with the first image built from main.
-    newTag: sha-ea0df68ce5bb2d2054fc707676574d05d785acfa
+    newTag: sha-9b03d07d9d3c3e14eb543e87d6c4d070e5f1d712

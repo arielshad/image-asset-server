@@ -6,7 +6,7 @@
       "space"
     ]
   },
-  "updatedAt": "2026-11-25T14:17:32.656Z",
+  "updatedAt": "2026-12-16T15:22:33.477Z",
   "images": [
     {
       "id": "nasa:GSFC_20171208_Archive_e001464",
@@ -402,31 +402,6 @@
         "jpg"
       ],
       "year": 2017
-    },
-    {
-      "id": "openverse:5cde2b7d-139a-465b-bf0c-ca2178571c67",
-      "provider": "openverse",
-      "title": "Hubble Captures the Galaxy’s Biggest Ongoing Stellar Fireworks Show",
-      "category": "space",
-      "url": "https://www.flickr.com/photos/24662369@N07/48181466307",
-      "downloadable": true,
-      "thumbnailUrl": "https://api.openverse.org/v1/images/5cde2b7d-139a-465b-bf0c-ca2178571c67/thumb/",
-      "previewUrl": "https://api.openverse.org/v1/images/5cde2b7d-139a-465b-bf0c-ca2178571c67/thumb/",
-      "author": "NASA Goddard Photo and Video",
-      "license": {
-        "id": "CC-BY-2.0",
-        "name": "CC BY 2.0",
-        "url": "https://creativecommons.org/licenses/by/2.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "square",
-      "width": 985,
-      "height": 985
     },
     {
       "id": "nasa:GSFC_20171208_Archive_e002076",
@@ -957,6 +932,31 @@
       "orientation": "square",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "id": "openverse:149b3f24-e48e-4a0a-917f-f2c0f051b968",
+      "provider": "openverse",
+      "title": "Nebula",
+      "category": "space",
+      "url": "https://www.flickr.com/photos/86509754@N00/2412013186",
+      "downloadable": true,
+      "thumbnailUrl": "https://api.openverse.org/v1/images/149b3f24-e48e-4a0a-917f-f2c0f051b968/thumb/",
+      "previewUrl": "https://live.staticflickr.com/3218/2412013186_8d06cbbd64_m.jpg",
+      "author": "Gandalf.",
+      "license": {
+        "id": "CC-BY-NC-ND-2.0",
+        "name": "CC BY-NC-ND 2.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "verdict": "no",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "portrait",
+      "width": 212,
+      "height": 240
     }
   ]
 }

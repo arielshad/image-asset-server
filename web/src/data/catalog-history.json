@@ -820,22 +820,22 @@
   },
   {
     "date": "2026-12-16",
-    "listings": 141345491,
-    "free": 141345491,
+    "listings": 141393442,
+    "free": 141393442,
     "byCategory": {
       "archive": 1133754,
-      "icons": 584002,
-      "art": 101089
+      "icons": 592303,
+      "art": 101091
     },
     "sources": {
       "openverse": 918300393,
-      "wikimediacommons": 138985524,
+      "wikimediacommons": 139025140,
       "loc": 1133754,
-      "iconify": 584002,
-      "met": 371875,
-      "nasa": 169247,
+      "iconify": 592303,
+      "met": 371897,
+      "nasa": 169257,
       "artic": 59184,
-      "cleveland": 41905
+      "cleveland": 41907
     }
   }
 ]

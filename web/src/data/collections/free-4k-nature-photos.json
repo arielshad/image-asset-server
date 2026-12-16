@@ -7,7 +7,7 @@
     ],
     "minResolution": 2160
   },
-  "updatedAt": "2026-12-12T19:36:35.915Z",
+  "updatedAt": "2026-12-16T15:22:22.829Z",
   "images": [
     {
       "id": "wikimediacommons:Landscape_during_Laugavegur_hiking_trail_2-CA_reduced.jpg",
@@ -801,31 +801,6 @@
       "height": 2643
     },
     {
-      "id": "openverse:b63c0ce4-cfdb-4eab-b6e7-527833ed5c31",
-      "provider": "openverse",
-      "title": "Jaraguá do Sul Landscape",
-      "category": "nature",
-      "url": "https://commons.wikimedia.org/w/index.php?curid=41390756",
-      "downloadable": true,
-      "thumbnailUrl": "https://api.openverse.org/v1/images/b63c0ce4-cfdb-4eab-b6e7-527833ed5c31/thumb/",
-      "previewUrl": "https://api.openverse.org/v1/images/b63c0ce4-cfdb-4eab-b6e7-527833ed5c31/thumb/",
-      "author": "Giro720",
-      "license": {
-        "id": "CC-BY-SA-4.0",
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "landscape",
-      "width": 6000,
-      "height": 4000
-    },
-    {
       "id": "nasa:iss075e0118823",
       "provider": "nasa",
       "title": "The dramatic landscape of southern Bolivia in the Andean foothills",
@@ -856,56 +831,6 @@
       "year": 2026
     },
     {
-      "id": "openverse:4c87bacb-a6cf-4f2f-a747-6e9b9789438a",
-      "provider": "openverse",
-      "title": "Landscape with Fisherman by Gustave Courbet, 1872 - Corcoran Gallery of Art - DSC01349",
-      "category": "nature",
-      "url": "https://commons.wikimedia.org/w/index.php?curid=21186049",
-      "downloadable": true,
-      "thumbnailUrl": "https://api.openverse.org/v1/images/4c87bacb-a6cf-4f2f-a747-6e9b9789438a/thumb/",
-      "previewUrl": "https://api.openverse.org/v1/images/4c87bacb-a6cf-4f2f-a747-6e9b9789438a/thumb/",
-      "author": "Daderot",
-      "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "landscape",
-      "width": 3829,
-      "height": 3104
-    },
-    {
-      "id": "openverse:a773d15c-9654-4f47-ab51-f98298b9f742",
-      "provider": "openverse",
-      "title": "PikiWiki Israel 11206 Landscape view",
-      "category": "nature",
-      "url": "https://commons.wikimedia.org/w/index.php?curid=12569125",
-      "downloadable": true,
-      "thumbnailUrl": "https://api.openverse.org/v1/images/a773d15c-9654-4f47-ab51-f98298b9f742/thumb/",
-      "previewUrl": "https://api.openverse.org/v1/images/a773d15c-9654-4f47-ab51-f98298b9f742/thumb/",
-      "author": "חיים בוזנה",
-      "license": {
-        "id": "CC-BY-2.5",
-        "name": "CC BY 2.5",
-        "url": "https://creativecommons.org/licenses/by/2.5/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "landscape",
-      "width": 4320,
-      "height": 3240
-    },
-    {
       "id": "wikimediacommons:Herbstliche_Landschaft_vom_Hambacher_Schlosss_2020_IMG_8158.jpg",
       "provider": "wikimediacommons",
       "title": "Herbstliche Landschaft vom Hambacher Schlosss 2020 IMG 8158",
@@ -933,6 +858,81 @@
       "width": 5616,
       "height": 3744,
       "year": 2020
+    },
+    {
+      "id": "openverse:1f75e54b-6c6a-4d7e-a297-f8bc4465c867",
+      "provider": "openverse",
+      "title": "Torregrotta landscape",
+      "category": "nature",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=25411211",
+      "downloadable": true,
+      "thumbnailUrl": "https://api.openverse.org/v1/images/1f75e54b-6c6a-4d7e-a297-f8bc4465c867/thumb/",
+      "previewUrl": "https://api.openverse.org/v1/images/1f75e54b-6c6a-4d7e-a297-f8bc4465c867/thumb/",
+      "author": "Alphacentauri2007",
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 7192,
+      "height": 3300
+    },
+    {
+      "id": "openverse:e94171d9-1417-4e31-aa9d-91b8b8b4a135",
+      "provider": "openverse",
+      "title": "Alessandria panorama landscape pontemeier mandrogni lisondria tanaro",
+      "category": "nature",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=106982515",
+      "downloadable": true,
+      "thumbnailUrl": "https://api.openverse.org/v1/images/e94171d9-1417-4e31-aa9d-91b8b8b4a135/thumb/",
+      "previewUrl": "https://api.openverse.org/v1/images/e94171d9-1417-4e31-aa9d-91b8b8b4a135/thumb/",
+      "author": "Lampofinale",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 8000,
+      "height": 6000
+    },
+    {
+      "id": "openverse:860fd74d-1523-4634-acf1-8c3ca2c62d4a",
+      "provider": "openverse",
+      "title": "Tessellated Pavement Sunrise Landscape",
+      "category": "nature.sky",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=5810617",
+      "downloadable": true,
+      "thumbnailUrl": "https://api.openverse.org/v1/images/860fd74d-1523-4634-acf1-8c3ca2c62d4a/thumb/",
+      "previewUrl": "https://api.openverse.org/v1/images/860fd74d-1523-4634-acf1-8c3ca2c62d4a/thumb/",
+      "author": "JJ Harrison (https://www.jjharrison.com.au/)",
+      "license": {
+        "id": "CC-BY-SA-2.5",
+        "name": "CC BY-SA 2.5",
+        "url": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 3587,
+      "height": 2391
     }
   ]
 }

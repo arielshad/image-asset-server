@@ -1,19 +1,19 @@
 {
-  "countedAt": "2026-12-19T09:59:50.191Z",
+  "countedAt": "2026-12-20T10:05:46.802Z",
   "totals": {
     "listings": {
-      "count": 141439882,
+      "count": 141567783,
       "atLeast": true
     },
     "free": {
-      "count": 141439882,
+      "count": 141567783,
       "atLeast": true
     },
     "cc0": {
       "count": 11464
     },
     "directDownload": {
-      "count": 141439882,
+      "count": 141567783,
       "atLeast": true
     },
     "addedLast30Days": 0,
@@ -22,19 +22,19 @@
   },
   "byCategory": {
     "archive": {
-      "count": 1047923
+      "count": 1133702
     },
     "icons": {
-      "count": 600187
+      "count": 614678
     },
     "art": {
       "count": 101200
     }
   },
   "byLicense": {
-    "MIT": 390165,
-    "Apache-2.0": 85865,
-    "CC-BY-4.0": 74536,
+    "MIT": 390480,
+    "Apache-2.0": 89831,
+    "CC-BY-4.0": 84746,
     "CC-BY-SA-4.0": 22551,
     "CC0-1.0": 11464,
     "ISC": 6621,
@@ -115,7 +115,7 @@
       },
       "method": "api.openverse.org /v1/images/stats/: media_count per source, summed",
       "mirror": true,
-      "countedAt": "2026-12-19T09:59:50.191Z"
+      "countedAt": "2026-12-20T10:05:46.802Z"
     },
     {
       "id": "wikimediacommons",
@@ -123,15 +123,15 @@
       "homepage": "https://commons.wikimedia.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 139149248,
-      "free": 139149248,
+      "total": 139176836,
+      "free": 139176836,
       "byCategory": {},
       "categories": {
-        "Vector drawings (SVG)": 5462310,
-        "4K or larger": 78866984
+        "Vector drawings (SVG)": 5467635,
+        "4K or larger": 78881126
       },
       "method": "MediaWiki search totalhits for filetype:bitmap|drawing (and filetype:drawing, filew/fileh for the tiers)",
-      "countedAt": "2026-12-19T09:59:50.191Z"
+      "countedAt": "2026-12-20T10:05:46.802Z"
     },
     {
       "id": "loc",
@@ -139,17 +139,13 @@
       "homepage": "https://www.loc.gov/photos/",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 1047923,
-      "free": 1047923,
+      "total": 1133702,
+      "free": 1133702,
       "byCategory": {
-        "archive": 1047923
+        "archive": 1133702
       },
       "method": "loc.gov /photos/ pagination.of with fa=access-restricted:false",
-      "countedAt": "2026-12-17T10:56:08.195Z",
-      "stale": {
-        "since": "2026-12-17T10:56:08.195Z",
-        "error": "The operation was aborted due to timeout"
-      }
+      "countedAt": "2026-12-20T10:05:46.802Z"
     },
     {
       "id": "iconify",
@@ -157,15 +153,15 @@
       "homepage": "https://iconify.design",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 600187,
-      "free": 600187,
+      "total": 614678,
+      "free": 614678,
       "byCategory": {
-        "icons": 600187
+        "icons": 614678
       },
       "byLicense": {
-        "Apache-2.0": 85865,
-        "MIT": 390165,
-        "CC-BY-4.0": 74536,
+        "Apache-2.0": 89831,
+        "MIT": 390480,
+        "CC-BY-4.0": 84746,
         "ISC": 6621,
         "CC-BY-SA-4.0": 22551,
         "MPL-2.0": 288,
@@ -182,24 +178,24 @@
       },
       "categories": {
         "Material": 51625,
-        "UI 24px": 303477,
+        "UI 24px": 314707,
         "UI 16px / 32px": 13311,
         "UI Other / Mixed Grid": 70936,
-        "UI Multicolor": 34036,
-        "Programming": 7812,
-        "Logos": 34567,
+        "UI Multicolor": 37099,
+        "Programming": 7849,
+        "Logos": 34575,
         "Emoji": 29448,
         "Location": 5036,
         "Flags": 1751,
         "Holiday / Seasonal": 7200,
         "Apps": 1200,
-        "Thematic": 5157,
+        "Thematic": 5310,
         "High Detail": 18215,
         "High Detail Multicolor": 1767,
         "Archive / Unmaintained": 14649
       },
       "method": "api.iconify.design /collections: `total` per icon set, summed",
-      "countedAt": "2026-12-19T09:59:50.191Z"
+      "countedAt": "2026-12-20T10:05:46.802Z"
     },
     {
       "id": "met",
@@ -207,15 +203,15 @@
       "homepage": "https://www.metmuseum.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 372053,
-      "free": 372053,
+      "total": 372096,
+      "free": 372096,
       "byCategory": {},
       "categories": {
-        "paintings": 61383,
-        "photographs": 37781
+        "paintings": 61405,
+        "photographs": 37782
       },
       "method": "collectionapi.metmuseum.org v1.1 search totals with hasImages=true&isPublicDomain=true",
-      "countedAt": "2026-12-19T09:59:50.191Z"
+      "countedAt": "2026-12-20T10:05:46.802Z"
     },
     {
       "id": "nasa",
@@ -232,7 +228,7 @@
         "Earth": 41322
       },
       "method": "images-api.nasa.gov search total_hits for media_type=image (q=nasa matches almost every item, so it is a lower bound)",
-      "countedAt": "2026-12-19T09:59:50.191Z"
+      "countedAt": "2026-12-20T10:05:46.802Z"
     },
     {
       "id": "artic",
@@ -249,7 +245,7 @@
         "paintings": 1937
       },
       "method": "api.artic.edu artworks/search pagination.total with is_public_domain=true and an image_id",
-      "countedAt": "2026-12-19T09:59:50.191Z"
+      "countedAt": "2026-12-20T10:05:46.802Z"
     },
     {
       "id": "cleveland",
@@ -267,7 +263,7 @@
         "photographs": 1012
       },
       "method": "openaccess-api.clevelandart.org info.total with has_image=1&cc0=1 (and type= for the breakdown)",
-      "countedAt": "2026-12-19T09:59:50.191Z"
+      "countedAt": "2026-12-20T10:05:46.802Z"
     }
   ],
   "linked": [

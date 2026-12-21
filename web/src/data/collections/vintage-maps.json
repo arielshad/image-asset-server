@@ -6,7 +6,7 @@
       "archive.map"
     ]
   },
-  "updatedAt": "2026-12-19T10:01:35.415Z",
+  "updatedAt": "2026-12-21T11:45:42.907Z",
   "images": [
     {
       "id": "wikimediacommons:Old_map_of_Kyiv.jpg",
@@ -494,6 +494,34 @@
       "orientation": "portrait",
       "width": 863,
       "height": 1024
+    },
+    {
+      "id": "loc:2019701186",
+      "provider": "loc",
+      "title": "[Map of the old city of Jerusalem",
+      "category": "archive.map",
+      "url": "https://www.loc.gov/item/2019701186/",
+      "downloadable": true,
+      "styles": [
+        "photo"
+      ],
+      "thumbnailUrl": "https://tile.loc.gov/storage-services/service/pnp/matpc/09900/09964r.jpg",
+      "previewUrl": "https://tile.loc.gov/storage-services/service/pnp/matpc/09900/09964v.jpg",
+      "license": {
+        "id": "LicenseRef-No-Known-Restrictions",
+        "name": "No known restrictions on publication",
+        "url": "https://www.loc.gov/legal/understanding-copyright/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "portrait",
+      "width": 755,
+      "height": 1024,
+      "year": 1898
     }
   ]
 }

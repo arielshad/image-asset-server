@@ -937,5 +937,25 @@
       "artic": 59293,
       "cleveland": 41907
     }
+  },
+  {
+    "date": "2026-12-22",
+    "listings": 141638083,
+    "free": 141638083,
+    "byCategory": {
+      "archive": 1133703,
+      "icons": 617769,
+      "art": 101199
+    },
+    "sources": {
+      "openverse": 918684224,
+      "wikimediacommons": 139244021,
+      "loc": 1133703,
+      "iconify": 617769,
+      "met": 372120,
+      "nasa": 169271,
+      "artic": 59293,
+      "cleveland": 41906
+    }
   }
 ]

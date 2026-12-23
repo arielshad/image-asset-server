@@ -7,7 +7,7 @@
     ],
     "minResolution": 2160
   },
-  "updatedAt": "2026-12-18T10:30:32.383Z",
+  "updatedAt": "2026-12-23T11:26:49.914Z",
   "images": [
     {
       "id": "wikimediacommons:Landscape_during_Laugavegur_hiking_trail_2-CA_reduced.jpg",
@@ -671,31 +671,6 @@
       "height": 3720
     },
     {
-      "id": "openverse:9e6175d0-2f64-40bc-8632-08de37236821",
-      "provider": "openverse",
-      "title": "Tibet landscape",
-      "category": "nature",
-      "url": "https://commons.wikimedia.org/w/index.php?curid=2522362",
-      "downloadable": true,
-      "thumbnailUrl": "https://api.openverse.org/v1/images/9e6175d0-2f64-40bc-8632-08de37236821/thumb/",
-      "previewUrl": "https://api.openverse.org/v1/images/9e6175d0-2f64-40bc-8632-08de37236821/thumb/",
-      "author": "Luo Shaoyang from Beijing, China",
-      "license": {
-        "id": "CC-BY-2.0",
-        "name": "CC BY 2.0",
-        "url": "https://creativecommons.org/licenses/by/2.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "landscape",
-      "width": 3872,
-      "height": 2592
-    },
-    {
       "id": "openverse:bd7f5792-54f5-497e-ba7d-e293496c10d6",
       "provider": "openverse",
       "title": "Taipei Landscape",
@@ -801,31 +776,6 @@
       "year": 2026
     },
     {
-      "id": "openverse:1f75e54b-6c6a-4d7e-a297-f8bc4465c867",
-      "provider": "openverse",
-      "title": "Torregrotta landscape",
-      "category": "nature",
-      "url": "https://commons.wikimedia.org/w/index.php?curid=25411211",
-      "downloadable": true,
-      "thumbnailUrl": "https://api.openverse.org/v1/images/1f75e54b-6c6a-4d7e-a297-f8bc4465c867/thumb/",
-      "previewUrl": "https://api.openverse.org/v1/images/1f75e54b-6c6a-4d7e-a297-f8bc4465c867/thumb/",
-      "author": "Alphacentauri2007",
-      "license": {
-        "id": "CC-BY-SA-3.0",
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "verdict": "restricted",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "landscape",
-      "width": 7192,
-      "height": 3300
-    },
-    {
       "id": "openverse:e94171d9-1417-4e31-aa9d-91b8b8b4a135",
       "provider": "openverse",
       "title": "Alessandria panorama landscape pontemeier mandrogni lisondria tanaro",
@@ -903,6 +853,61 @@
       "width": 6719,
       "height": 4480,
       "year": 2019
+    },
+    {
+      "id": "openverse:a773d15c-9654-4f47-ab51-f98298b9f742",
+      "provider": "openverse",
+      "title": "PikiWiki Israel 11206 Landscape view",
+      "category": "nature",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=12569125",
+      "downloadable": true,
+      "thumbnailUrl": "https://api.openverse.org/v1/images/a773d15c-9654-4f47-ab51-f98298b9f742/thumb/",
+      "previewUrl": "https://api.openverse.org/v1/images/a773d15c-9654-4f47-ab51-f98298b9f742/thumb/",
+      "author": "חיים בוזנה",
+      "license": {
+        "id": "CC-BY-2.5",
+        "name": "CC BY 2.5",
+        "url": "https://creativecommons.org/licenses/by/2.5/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 4320,
+      "height": 3240
+    },
+    {
+      "id": "nasa:iss075e0327335",
+      "provider": "nasa",
+      "title": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan",
+      "category": "nature.water",
+      "url": "https://images.nasa.gov/details/iss075e0327335",
+      "downloadable": true,
+      "styles": [
+        "photo"
+      ],
+      "thumbnailUrl": "https://images-assets.nasa.gov/image/iss075e0327335/iss075e0327335~thumb.jpg",
+      "previewUrl": "https://images-assets.nasa.gov/image/iss075e0327335/iss075e0327335~medium.jpg",
+      "author": "NASA JSC",
+      "license": {
+        "id": "LicenseRef-NASA-Media",
+        "name": "NASA media (public domain in the US)",
+        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "verdict": "yes-with-credit",
+        "attributionRequired": true,
+        "editorial": true
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 5712,
+      "height": 4284,
+      "year": 2026
     }
   ]
 }

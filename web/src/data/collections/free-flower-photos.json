@@ -6,7 +6,7 @@
       "nature.plants"
     ]
   },
-  "updatedAt": "2026-12-03T03:47:08.050Z",
+  "updatedAt": "2026-12-23T11:27:00.287Z",
   "images": [
     {
       "id": "nasa:GSFC_20171208_Archive_e002014",
@@ -993,15 +993,15 @@
       "height": 684
     },
     {
-      "id": "openverse:e9c048dc-78c5-4148-ad87-27d07219e0c7",
+      "id": "openverse:b57a94db-99ba-4b8d-beb8-06f7e628b31d",
       "provider": "openverse",
-      "title": "Two Yellow Flowers+",
+      "title": "Flowers-After-Rain-1",
       "category": "nature.plants",
-      "url": "https://www.flickr.com/photos/34534185@N00/120196332",
+      "url": "https://www.flickr.com/photos/66070376@N06/7162249350",
       "downloadable": true,
-      "thumbnailUrl": "https://api.openverse.org/v1/images/e9c048dc-78c5-4148-ad87-27d07219e0c7/thumb/",
-      "previewUrl": "https://live.staticflickr.com/47/120196332_8c39341d37_b.jpg",
-      "author": "Sheba Also 18 Million Views",
+      "thumbnailUrl": "https://api.openverse.org/v1/images/b57a94db-99ba-4b8d-beb8-06f7e628b31d/thumb/",
+      "previewUrl": "https://live.staticflickr.com/7090/7162249350_d6046727c7_b.jpg",
+      "author": "Chris Sorge",
       "license": {
         "id": "CC-BY-SA-2.0",
         "name": "CC BY-SA 2.0",
@@ -1015,7 +1015,7 @@
       ],
       "orientation": "landscape",
       "width": 1024,
-      "height": 757
+      "height": 747
     }
   ]
 }

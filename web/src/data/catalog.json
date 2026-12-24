@@ -1,19 +1,19 @@
 {
-  "countedAt": "2026-12-23T11:26:35.008Z",
+  "countedAt": "2026-12-24T11:26:03.665Z",
   "totals": {
     "listings": {
-      "count": 141671109,
+      "count": 141704300,
       "atLeast": true
     },
     "free": {
-      "count": 141671109,
+      "count": 141704300,
       "atLeast": true
     },
     "cc0": {
       "count": 11464
     },
     "directDownload": {
-      "count": 141671109,
+      "count": 141704300,
       "atLeast": true
     },
     "addedLast30Days": 0,
@@ -115,7 +115,7 @@
       },
       "method": "api.openverse.org /v1/images/stats/: media_count per source, summed",
       "mirror": true,
-      "countedAt": "2026-12-23T11:26:35.008Z"
+      "countedAt": "2026-12-24T11:26:03.665Z"
     },
     {
       "id": "wikimediacommons",
@@ -123,15 +123,15 @@
       "homepage": "https://commons.wikimedia.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 139277007,
-      "free": 139277007,
+      "total": 139310193,
+      "free": 139310193,
       "byCategory": {},
       "categories": {
-        "Vector drawings (SVG)": 5479483,
-        "4K or larger": 78941108
+        "Vector drawings (SVG)": 5485282,
+        "4K or larger": 78960398
       },
       "method": "MediaWiki search totalhits for filetype:bitmap|drawing (and filetype:drawing, filew/fileh for the tiers)",
-      "countedAt": "2026-12-23T11:26:35.008Z"
+      "countedAt": "2026-12-24T11:26:03.665Z"
     },
     {
       "id": "loc",
@@ -145,7 +145,11 @@
         "archive": 1133703
       },
       "method": "loc.gov /photos/ pagination.of with fa=access-restricted:false",
-      "countedAt": "2026-12-23T11:26:35.008Z"
+      "countedAt": "2026-12-23T11:26:35.008Z",
+      "stale": {
+        "since": "2026-12-23T11:26:35.008Z",
+        "error": "The operation was aborted due to timeout"
+      }
     },
     {
       "id": "iconify",
@@ -195,7 +199,7 @@
         "Archive / Unmaintained": 14649
       },
       "method": "api.iconify.design /collections: `total` per icon set, summed",
-      "countedAt": "2026-12-23T11:26:35.008Z"
+      "countedAt": "2026-12-24T11:26:03.665Z"
     },
     {
       "id": "met",
@@ -203,15 +207,15 @@
       "homepage": "https://www.metmuseum.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 372136,
-      "free": 372136,
+      "total": 372141,
+      "free": 372141,
       "byCategory": {},
       "categories": {
-        "paintings": 61408,
+        "paintings": 61409,
         "photographs": 37805
       },
       "method": "collectionapi.metmuseum.org v1.1 search totals with hasImages=true&isPublicDomain=true",
-      "countedAt": "2026-12-23T11:26:35.008Z"
+      "countedAt": "2026-12-24T11:26:03.665Z"
     },
     {
       "id": "nasa",
@@ -228,7 +232,7 @@
         "Earth": 41333
       },
       "method": "images-api.nasa.gov search total_hits for media_type=image (q=nasa matches almost every item, so it is a lower bound)",
-      "countedAt": "2026-12-23T11:26:35.008Z"
+      "countedAt": "2026-12-24T11:26:03.665Z"
     },
     {
       "id": "artic",
@@ -245,7 +249,7 @@
         "paintings": 1937
       },
       "method": "api.artic.edu artworks/search pagination.total with is_public_domain=true and an image_id",
-      "countedAt": "2026-12-23T11:26:35.008Z"
+      "countedAt": "2026-12-24T11:26:03.665Z"
     },
     {
       "id": "cleveland",
@@ -263,7 +267,7 @@
         "photographs": 1012
       },
       "method": "openaccess-api.clevelandart.org info.total with has_image=1&cc0=1 (and type= for the breakdown)",
-      "countedAt": "2026-12-23T11:26:35.008Z"
+      "countedAt": "2026-12-24T11:26:03.665Z"
     }
   ],
   "linked": [

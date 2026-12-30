@@ -6,37 +6,8 @@
       "art.drawing"
     ]
   },
-  "updatedAt": "2026-12-11T20:49:21.616Z",
+  "updatedAt": "2026-12-30T11:51:15.598Z",
   "images": [
-    {
-      "id": "loc:2022631227",
-      "provider": "loc",
-      "title": "Japanese woodblock print - triptych",
-      "category": "art.drawing",
-      "url": "https://www.loc.gov/item/2022631227/",
-      "downloadable": true,
-      "styles": [
-        "drawing"
-      ],
-      "thumbnailUrl": "https://tile.loc.gov/storage-services/service/pnp/jpd/03000/03099r.jpg",
-      "previewUrl": "https://tile.loc.gov/storage-services/service/pnp/jpd/03000/03099v.jpg",
-      "author": "Toyokuni Utagawa",
-      "license": {
-        "id": "LicenseRef-No-Known-Restrictions",
-        "name": "No known restrictions on publication",
-        "url": "https://www.loc.gov/legal/understanding-copyright/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "portrait",
-      "width": 716,
-      "height": 1024,
-      "year": 1783
-    },
     {
       "id": "wikimediacommons:Chinese_woodblock_print_-_MET_CP_481_(cropped).jpg",
       "provider": "wikimediacommons",
@@ -89,35 +60,6 @@
       "width": 9394,
       "height": 8810,
       "year": 1662
-    },
-    {
-      "id": "loc:2022631077",
-      "provider": "loc",
-      "title": "Japanese woodblock print",
-      "category": "art.drawing",
-      "url": "https://www.loc.gov/item/2022631077/",
-      "downloadable": true,
-      "styles": [
-        "drawing"
-      ],
-      "thumbnailUrl": "https://tile.loc.gov/storage-services/service/pnp/jpd/02900/02991_150px.jpg",
-      "previewUrl": "https://tile.loc.gov/storage-services/service/pnp/jpd/02900/02991v.jpg",
-      "author": "Kuniyoshi Utagawa",
-      "license": {
-        "id": "LicenseRef-No-Known-Restrictions",
-        "name": "No known restrictions on publication",
-        "url": "https://www.loc.gov/legal/understanding-copyright/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "square",
-      "width": 977,
-      "height": 1024,
-      "year": 1814
     },
     {
       "id": "wikimediacommons:Saigo_Takamori_Woodblock_Print_Portrait_by_Hasegawa_Sadanobu_II_1877.png",
@@ -226,35 +168,6 @@
       "orientation": "portrait",
       "width": 889,
       "height": 1185
-    },
-    {
-      "id": "loc:2019647536",
-      "provider": "loc",
-      "title": "Twelve Months of the Year woodblock print portfolio.] [Print for July, nude woman recumbent in field of flowers basking in rays of sun",
-      "category": "art.drawing",
-      "url": "https://www.loc.gov/item/2019647536/",
-      "downloadable": true,
-      "styles": [
-        "drawing"
-      ],
-      "thumbnailUrl": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/64300/64376r.jpg",
-      "previewUrl": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/64300/64376v.jpg",
-      "author": "Winold Reiss",
-      "license": {
-        "id": "LicenseRef-No-Known-Restrictions",
-        "name": "No known restrictions on publication",
-        "url": "https://www.loc.gov/legal/understanding-copyright/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "portrait",
-      "width": 770,
-      "height": 1024,
-      "year": 1923
     },
     {
       "id": "artic:4371",
@@ -368,35 +281,6 @@
       "year": 1832
     },
     {
-      "id": "loc:2019647541",
-      "provider": "loc",
-      "title": "Twelve Months of the Year woodblock print portfolio.] [Print for November, huge male head with frosty locks arching above plowed fields and bare trees",
-      "category": "art.drawing",
-      "url": "https://www.loc.gov/item/2019647541/",
-      "downloadable": true,
-      "styles": [
-        "drawing"
-      ],
-      "thumbnailUrl": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/64300/64381r.jpg",
-      "previewUrl": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/64300/64381v.jpg",
-      "author": "Winold Reiss",
-      "license": {
-        "id": "LicenseRef-No-Known-Restrictions",
-        "name": "No known restrictions on publication",
-        "url": "https://www.loc.gov/legal/understanding-copyright/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "portrait",
-      "width": 771,
-      "height": 1024,
-      "year": 1923
-    },
-    {
       "id": "wikimediacommons:Chinese_woodblock_print_-_MET_CP_402_(cropped).jpg",
       "provider": "wikimediacommons",
       "title": "Chinese woodblock print - MET CP 402 (cropped)",
@@ -503,35 +387,6 @@
       "width": 800,
       "height": 521,
       "year": 1927
-    },
-    {
-      "id": "loc:2019647539",
-      "provider": "loc",
-      "title": "Twelve Months of the Year woodblock print portfolio.] [Print for October, woman with bowed head and long tresses standing over a gravesite with leaves falling around her",
-      "category": "art.drawing",
-      "url": "https://www.loc.gov/item/2019647539/",
-      "downloadable": true,
-      "styles": [
-        "drawing"
-      ],
-      "thumbnailUrl": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/64300/64379r.jpg",
-      "previewUrl": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/64300/64379v.jpg",
-      "author": "Winold Reiss",
-      "license": {
-        "id": "LicenseRef-No-Known-Restrictions",
-        "name": "No known restrictions on publication",
-        "url": "https://www.loc.gov/legal/understanding-copyright/",
-        "verdict": "yes",
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "portrait",
-      "width": 781,
-      "height": 1024,
-      "year": 1923
     },
     {
       "id": "cleveland:679100",
@@ -998,6 +853,148 @@
       "orientation": "landscape",
       "width": 1024,
       "height": 707
+    },
+    {
+      "id": "cleveland:694844",
+      "provider": "cleveland",
+      "title": "Two Prints: Mu Yuying Smashes the Gate of Heaven Formation; Happy Fisherfolk",
+      "category": "art.drawing",
+      "url": "https://clevelandart.org/art/2025.91",
+      "downloadable": true,
+      "styles": [
+        "drawing"
+      ],
+      "thumbnailUrl": "https://openaccess-cdn.clevelandart.org/2025.91/2025.91_web.jpg",
+      "previewUrl": "https://openaccess-cdn.clevelandart.org/2025.91/2025.91_web.jpg",
+      "license": {
+        "id": "LicenseRef-Museum-Open-Access",
+        "name": "Public domain (museum open access, CC0)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "tif",
+        "jpg"
+      ],
+      "orientation": "portrait",
+      "width": 11596,
+      "height": 14595,
+      "year": 1662
+    },
+    {
+      "id": "cleveland:679092",
+      "provider": "cleveland",
+      "title": "Satirical Prints of Suzhou Customs",
+      "category": "art.drawing",
+      "url": "https://clevelandart.org/art/2025.62",
+      "downloadable": true,
+      "styles": [
+        "drawing"
+      ],
+      "thumbnailUrl": "https://openaccess-cdn.clevelandart.org/2025.62/2025.62_web.jpg",
+      "previewUrl": "https://openaccess-cdn.clevelandart.org/2025.62/2025.62_web.jpg",
+      "license": {
+        "id": "LicenseRef-Museum-Open-Access",
+        "name": "Public domain (museum open access, CC0)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "tif",
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 10892,
+      "height": 7911,
+      "year": 1760
+    },
+    {
+      "id": "artic:4378",
+      "provider": "artic",
+      "title": "Arai, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Tokaido with Poem (Kyoka iri Tokaido)",
+      "category": "art.drawing",
+      "url": "https://www.artic.edu/artworks/4378",
+      "downloadable": true,
+      "styles": [
+        "drawing"
+      ],
+      "thumbnailUrl": "https://www.artic.edu/iiif/2/5f02bf6d-cc6d-a56f-bebb-c7c8136d43cc/full/400,/0/default.jpg",
+      "previewUrl": "https://www.artic.edu/iiif/2/5f02bf6d-cc6d-a56f-bebb-c7c8136d43cc/full/843,/0/default.jpg",
+      "author": "Utagawa Hiroshige",
+      "license": {
+        "id": "LicenseRef-Museum-Open-Access",
+        "name": "Public domain (museum open access, CC0)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 3000,
+      "height": 2188,
+      "year": 1832
+    },
+    {
+      "id": "wikimediacommons:Nigatsudō_by_Yoshida_Hiroshi,_1926,_woodblock_print,_Honolulu_Museum_of_Art.jpg",
+      "provider": "wikimediacommons",
+      "title": "Nigatsudō by Yoshida Hiroshi, 1926, woodblock print, Honolulu Museum of Art",
+      "category": "art.drawing",
+      "url": "https://commons.wikimedia.org/wiki/File:Nigatsud%C5%8D_by_Yoshida_Hiroshi,_1926,_woodblock_print,_Honolulu_Museum_of_Art.jpg",
+      "downloadable": true,
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nigatsud%C5%8D_by_Yoshida_Hiroshi%2C_1926%2C_woodblock_print%2C_Honolulu_Museum_of_Art.jpg/330px-Nigatsud%C5%8D_by_Yoshida_Hiroshi%2C_1926%2C_woodblock_print%2C_Honolulu_Museum_of_Art.jpg",
+      "previewUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nigatsud%C5%8D_by_Yoshida_Hiroshi%2C_1926%2C_woodblock_print%2C_Honolulu_Museum_of_Art.jpg",
+      "author": "Yoshida Hiroshi",
+      "license": {
+        "id": "CC-PDM-1.0",
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "portrait",
+      "width": 543,
+      "height": 800,
+      "year": 1926
+    },
+    {
+      "id": "artic:4374",
+      "provider": "artic",
+      "title": "Maisaka: The Ferry at Imagiri (Maisaka, Imagiri funawatashi), from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Tokaido with Poem (Kyoka iri Tokaido)",
+      "category": "art.drawing",
+      "url": "https://www.artic.edu/artworks/4374",
+      "downloadable": true,
+      "styles": [
+        "drawing"
+      ],
+      "thumbnailUrl": "https://www.artic.edu/iiif/2/1c1e5e7e-3031-5e5e-3cd6-b744dc7927d3/full/400,/0/default.jpg",
+      "previewUrl": "https://www.artic.edu/iiif/2/1c1e5e7e-3031-5e5e-3cd6-b744dc7927d3/full/843,/0/default.jpg",
+      "author": "Utagawa Hiroshige",
+      "license": {
+        "id": "LicenseRef-Museum-Open-Access",
+        "name": "Public domain (museum open access, CC0)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 3000,
+      "height": 2194,
+      "year": 1832
     }
   ]
 }

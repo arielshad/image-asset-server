@@ -6,7 +6,7 @@
       "background"
     ]
   },
-  "updatedAt": "2026-12-03T03:47:31.830Z",
+  "updatedAt": "2027-01-01T12:45:13.931Z",
   "images": [
     {
       "id": "wikimediacommons:Vintage_Paper_Texture_(9789792113).jpg",
@@ -569,31 +569,6 @@
       "height": 683
     },
     {
-      "id": "openverse:f6a2ea9f-3663-4b74-9d7b-dae24a1eb673",
-      "provider": "openverse",
-      "title": "stained-paper-texture-6",
-      "category": "background",
-      "url": "https://www.flickr.com/photos/28920179@N03/3980094022",
-      "downloadable": true,
-      "thumbnailUrl": "https://api.openverse.org/v1/images/f6a2ea9f-3663-4b74-9d7b-dae24a1eb673/thumb/",
-      "previewUrl": "https://live.staticflickr.com/3502/3980094022_d0311f85fc_b.jpg",
-      "author": "designshard",
-      "license": {
-        "id": "CC-BY-2.0",
-        "name": "CC BY 2.0",
-        "url": "https://creativecommons.org/licenses/by/2.0/",
-        "verdict": "check-terms",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "portrait",
-      "width": 744,
-      "height": 1024
-    },
-    {
       "id": "openverse:6a5196e8-3810-4017-bd26-84f0d08b797c",
       "provider": "openverse",
       "title": "vintage paper texture",
@@ -727,6 +702,31 @@
       "downloadable": true,
       "thumbnailUrl": "https://api.openverse.org/v1/images/9a61c3fc-0df5-431a-bb7d-7bbc1dd6a4e8/thumb/",
       "previewUrl": "https://live.staticflickr.com/3496/3980091728_323e7e8e4a_b.jpg",
+      "author": "designshard",
+      "license": {
+        "id": "CC-BY-2.0",
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "verdict": "check-terms",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "portrait",
+      "width": 744,
+      "height": 1024
+    },
+    {
+      "id": "openverse:54e9e9ea-7d9d-4a35-8e63-52538e06895f",
+      "provider": "openverse",
+      "title": "stained-paper-texture-10",
+      "category": "background",
+      "url": "https://www.flickr.com/photos/28920179@N03/3980103014",
+      "downloadable": true,
+      "thumbnailUrl": "https://api.openverse.org/v1/images/54e9e9ea-7d9d-4a35-8e63-52538e06895f/thumb/",
+      "previewUrl": "https://live.staticflickr.com/2527/3980103014_7602482c04_b.jpg",
       "author": "designshard",
       "license": {
         "id": "CC-BY-2.0",

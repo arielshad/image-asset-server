@@ -7,7 +7,7 @@
     ],
     "minResolution": 2160
   },
-  "updatedAt": "2026-12-23T11:26:49.914Z",
+  "updatedAt": "2027-01-01T12:45:01.545Z",
   "images": [
     {
       "id": "wikimediacommons:Landscape_during_Laugavegur_hiking_trail_2-CA_reduced.jpg",
@@ -696,31 +696,6 @@
       "height": 3628
     },
     {
-      "id": "openverse:da45b879-1c87-4579-b1d6-12814b1d9dfc",
-      "provider": "openverse",
-      "title": "Meghalaya Abode of the Clouds India Nature in Laitmawsiang Landscape",
-      "category": "nature.sky",
-      "url": "https://commons.wikimedia.org/w/index.php?curid=33466845",
-      "downloadable": true,
-      "thumbnailUrl": "https://api.openverse.org/v1/images/da45b879-1c87-4579-b1d6-12814b1d9dfc/thumb/",
-      "previewUrl": "https://api.openverse.org/v1/images/da45b879-1c87-4579-b1d6-12814b1d9dfc/thumb/",
-      "author": "Rajesh Dutta",
-      "license": {
-        "id": "CC-BY-2.0",
-        "name": "CC BY 2.0",
-        "url": "https://creativecommons.org/licenses/by/2.0/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "landscape",
-      "width": 4050,
-      "height": 2700
-    },
-    {
       "id": "openverse:237360c7-1be7-4d56-8812-587c10b0df43",
       "provider": "openverse",
       "title": "Serengeti-Landscape-2012",
@@ -855,31 +830,6 @@
       "year": 2019
     },
     {
-      "id": "openverse:a773d15c-9654-4f47-ab51-f98298b9f742",
-      "provider": "openverse",
-      "title": "PikiWiki Israel 11206 Landscape view",
-      "category": "nature",
-      "url": "https://commons.wikimedia.org/w/index.php?curid=12569125",
-      "downloadable": true,
-      "thumbnailUrl": "https://api.openverse.org/v1/images/a773d15c-9654-4f47-ab51-f98298b9f742/thumb/",
-      "previewUrl": "https://api.openverse.org/v1/images/a773d15c-9654-4f47-ab51-f98298b9f742/thumb/",
-      "author": "חיים בוזנה",
-      "license": {
-        "id": "CC-BY-2.5",
-        "name": "CC BY 2.5",
-        "url": "https://creativecommons.org/licenses/by/2.5/",
-        "verdict": "yes-with-credit",
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "jpg"
-      ],
-      "orientation": "landscape",
-      "width": 4320,
-      "height": 3240
-    },
-    {
       "id": "nasa:iss075e0327335",
       "provider": "nasa",
       "title": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan",
@@ -908,6 +858,56 @@
       "width": 5712,
       "height": 4284,
       "year": 2026
+    },
+    {
+      "id": "openverse:4c87bacb-a6cf-4f2f-a747-6e9b9789438a",
+      "provider": "openverse",
+      "title": "Landscape with Fisherman by Gustave Courbet, 1872 - Corcoran Gallery of Art - DSC01349",
+      "category": "nature",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=21186049",
+      "downloadable": true,
+      "thumbnailUrl": "https://api.openverse.org/v1/images/4c87bacb-a6cf-4f2f-a747-6e9b9789438a/thumb/",
+      "previewUrl": "https://api.openverse.org/v1/images/4c87bacb-a6cf-4f2f-a747-6e9b9789438a/thumb/",
+      "author": "Daderot",
+      "license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verdict": "yes",
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 3829,
+      "height": 3104
+    },
+    {
+      "id": "openverse:1f75e54b-6c6a-4d7e-a297-f8bc4465c867",
+      "provider": "openverse",
+      "title": "Torregrotta landscape",
+      "category": "nature",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=25411211",
+      "downloadable": true,
+      "thumbnailUrl": "https://api.openverse.org/v1/images/1f75e54b-6c6a-4d7e-a297-f8bc4465c867/thumb/",
+      "previewUrl": "https://api.openverse.org/v1/images/1f75e54b-6c6a-4d7e-a297-f8bc4465c867/thumb/",
+      "author": "Alphacentauri2007",
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "verdict": "restricted",
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "jpg"
+      ],
+      "orientation": "landscape",
+      "width": 7192,
+      "height": 3300
     }
   ]
 }

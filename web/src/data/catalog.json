@@ -1,19 +1,19 @@
 {
-  "countedAt": "2027-01-01T12:44:47.169Z",
+  "countedAt": "2027-01-02T11:25:14.721Z",
   "totals": {
     "listings": {
-      "count": 142094252,
+      "count": 142094254,
       "atLeast": true
     },
     "free": {
-      "count": 142094252,
+      "count": 142094254,
       "atLeast": true
     },
     "cc0": {
       "count": 11471
     },
     "directDownload": {
-      "count": 142094252,
+      "count": 142094254,
       "atLeast": true
     },
     "addedLast30Days": 0,
@@ -56,11 +56,11 @@
       "homepage": "https://openverse.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 918954405,
-      "free": 918954405,
+      "total": 919128843,
+      "free": 919128843,
       "byCategory": {},
       "categories": {
-        "Wikimedia Commons": 91223362,
+        "Wikimedia Commons": 91320042,
         "Animal Diversity Web": 15554,
         "Biodiversity Heritage Library": 247705,
         "Brooklyn Museum": 72339,
@@ -77,7 +77,7 @@
         "Smithsonian Institution: Smithsonian Gardens": 13598,
         "Smithsonian Institution: Anacostia Community Museum": 773,
         "Geograph Britain and Ireland": 1090119,
-        "Metropolitan Museum of Art": 502081,
+        "Metropolitan Museum of Art": 502326,
         "Museums Victoria": 184155,
         "NASA": 131756,
         "Rawpixel": 1294516,
@@ -97,25 +97,25 @@
         "WOCinTech Chat": 268,
         "Finnish Heritage Agency": 318492,
         "StockSnap.io": 40450,
-        "WP Photo Directory": 48977,
+        "WP Photo Directory": 49120,
         "National Gallery of Denmark (SMK)": 53680,
         "Finnish Satakunnan Museum": 27542,
         "Just take it free": 221,
         "PhyloPic": 13448,
         "National Museum of Finland": 452,
-        "Europeana": 14240777,
+        "Europeana": 14278077,
         "iNaturalist": 266268617,
         "Nappy": 2211,
         "Wellcome Collection": 92478,
         "Gulbenkian Art Library": 7852,
-        "Flickr": 536950051,
+        "Flickr": 536990121,
         "Science Museum – UK": 106876,
         "Katmai National Park Service": 2189,
         "New York Public Library": 1281
       },
       "method": "api.openverse.org /v1/images/stats/: media_count per source, summed",
       "mirror": true,
-      "countedAt": "2027-01-01T12:44:47.169Z"
+      "countedAt": "2027-01-02T11:25:14.721Z"
     },
     {
       "id": "wikimediacommons",
@@ -131,7 +131,11 @@
         "4K or larger": 79138301
       },
       "method": "MediaWiki search totalhits for filetype:bitmap|drawing (and filetype:drawing, filew/fileh for the tiers)",
-      "countedAt": "2027-01-01T12:44:47.169Z"
+      "countedAt": "2027-01-01T12:44:47.169Z",
+      "stale": {
+        "since": "2027-01-01T12:44:47.169Z",
+        "error": "Commons API: Search is currently too busy. Please try again later."
+      }
     },
     {
       "id": "loc",
@@ -145,7 +149,7 @@
         "archive": 1133704
       },
       "method": "loc.gov /photos/ pagination.of with fa=access-restricted:false",
-      "countedAt": "2027-01-01T12:44:47.169Z"
+      "countedAt": "2027-01-02T11:25:14.721Z"
     },
     {
       "id": "iconify",
@@ -195,7 +199,7 @@
         "Archive / Unmaintained": 14649
       },
       "method": "api.iconify.design /collections: `total` per icon set, summed",
-      "countedAt": "2027-01-01T12:44:47.169Z"
+      "countedAt": "2027-01-02T11:25:14.721Z"
     },
     {
       "id": "met",
@@ -203,15 +207,15 @@
       "homepage": "https://www.metmuseum.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 372168,
-      "free": 372168,
+      "total": 372170,
+      "free": 372170,
       "byCategory": {},
       "categories": {
         "paintings": 61428,
         "photographs": 37805
       },
       "method": "collectionapi.metmuseum.org v1.1 search totals with hasImages=true&isPublicDomain=true",
-      "countedAt": "2027-01-01T12:44:47.169Z"
+      "countedAt": "2027-01-02T11:25:14.721Z"
     },
     {
       "id": "nasa",
@@ -228,7 +232,7 @@
         "Earth": 41449
       },
       "method": "images-api.nasa.gov search total_hits for media_type=image (q=nasa matches almost every item, so it is a lower bound)",
-      "countedAt": "2027-01-01T12:44:47.169Z"
+      "countedAt": "2027-01-02T11:25:14.721Z"
     },
     {
       "id": "artic",
@@ -245,7 +249,7 @@
         "paintings": 1937
       },
       "method": "api.artic.edu artworks/search pagination.total with is_public_domain=true and an image_id",
-      "countedAt": "2027-01-01T12:44:47.169Z"
+      "countedAt": "2027-01-02T11:25:14.721Z"
     },
     {
       "id": "cleveland",
@@ -263,7 +267,7 @@
         "photographs": 1019
       },
       "method": "openaccess-api.clevelandart.org info.total with has_image=1&cc0=1 (and type= for the breakdown)",
-      "countedAt": "2027-01-01T12:44:47.169Z"
+      "countedAt": "2027-01-02T11:25:14.721Z"
     }
   ],
   "linked": [
